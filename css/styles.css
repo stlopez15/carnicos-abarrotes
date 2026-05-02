@@ -1,0 +1,354 @@
+/* =============================================
+   CÁRNICOS & ABARROTES DON MARCOS — Estilos
+   ============================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #333;
+  background: #fafafa;
+  line-height: 1.6;
+}
+
+/* ---- HEADER ---- */
+header {
+  background: #7b1c1c;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 2rem;
+}
+
+.logo h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.logo p {
+  font-size: 0.78rem;
+  opacity: 0.85;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 0.95rem;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ---- HERO (index) ---- */
+.hero {
+  background: linear-gradient(135deg, #7b1c1c 0%, #b94040 50%, #e8a040 100%);
+  color: white;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.92;
+  max-width: 520px;
+  margin: 0 auto 28px;
+}
+
+/* ---- PAGE HERO (inner pages) ---- */
+.page-hero {
+  background: linear-gradient(135deg, #7b1c1c, #b94040);
+  color: white;
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.page-hero h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.page-hero p {
+  opacity: 0.9;
+  font-size: 1rem;
+}
+
+/* ---- BUTTON ---- */
+.btn {
+  display: inline-block;
+  background: white;
+  color: #7b1c1c;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+/* ---- ABOUT ---- */
+.about {
+  padding: 60px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 1.8rem;
+  color: #7b1c1c;
+  margin-bottom: 16px;
+}
+
+.about > p {
+  max-width: 680px;
+  margin: 0 auto 40px;
+  color: #555;
+  font-size: 1.02rem;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px 24px;
+  width: 280px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card span {
+  font-size: 2.2rem;
+}
+
+.card h3 {
+  color: #7b1c1c;
+  margin: 10px 0 8px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* ---- CATALOG ---- */
+.catalog {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 40px;
+}
+
+.cat-title {
+  font-size: 1.3rem;
+  color: #7b1c1c;
+  border-left: 4px solid #e8a040;
+  padding-left: 12px;
+  margin: 40px 0 20px;
+}
+
+.products {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  padding: 24px 20px;
+  flex: 1 1 200px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+}
+
+.product-img {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.product-card h4 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
+
+.price {
+  background: #7b1c1c;
+  color: white;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* ---- CONTACT ---- */
+.contact-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 40px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact-info h3,
+.contact-form h3 {
+  color: #7b1c1c;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.info-list li {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.map-placeholder {
+  background: #f0e8e8;
+  border-radius: 10px;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 2.5rem;
+  color: #7b1c1c;
+}
+
+.map-placeholder p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #7b1c1c;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background: #2b0e0e;
+  color: rgba(255,255,255,0.75);
+  text-align: center;
+  padding: 24px 40px;
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+
+  .hero h2 {
+    font-size: 1.6rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog, .about, .contact-section {
+    padding: 30px 20px;
+  }
+}
