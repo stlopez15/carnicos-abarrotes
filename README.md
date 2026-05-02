@@ -1,12 +1,12 @@
-# 🥩 Cárnicos & Abarrotes Don Marcos
+#  Cárnicos & Abarrotes Don Marcos
 
 Sitio web corporativo desarrollado como proyecto del Taller Práctico de GitHub — Ingeniería Web 1, Universidad Manuela Beltrán.
 
-## 📋 Descripción
+##  Descripción
 
 Página web de tres secciones para la empresa ficticia **Cárnicos & Abarrotes Don Marcos**, una distribuidora familiar bogotana. El proyecto fue construido utilizando HTML5 y CSS3, y publicado mediante GitHub Pages.
 
-## 🗂️ Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 carnicos-abarrotes/
@@ -18,19 +18,14 @@ carnicos-abarrotes/
 └── README.md
 ```
 
-## 🚀 Ver el sitio
+##  Ver el sitio
 
 El sitio está publicado en GitHub Pages:  
-👉 `https://TU-USUARIO.github.io/carnicos-abarrotes`
+ https://stlopez15.github.io/carnicos-abarrotes/
 
-## 🛠️ Tecnologías usadas
+##  Tecnologías usadas
 
 - HTML5
 - CSS3 (Flexbox, Grid, variables)
 - GitHub Pages (hosting gratuito)
 
-## 👤 Autor
-
-**Stewen Alejandro López Ramírez**  
-Ingeniería Web 1 — Universidad Manuela Beltrán  
-2024
